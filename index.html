@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>Своя игра: фронтенд</title>
+    <meta name="description" content="Командная викторина по HTML, CSS, JavaScript и TypeScript" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main id="app">
+      <header>
+        <h1>Своя игра: фронтенд</h1>
+        <span id="prog"></span>
+        <button id="bSet">Команды и правила</button>
+        <button id="bFull">На весь экран</button>
+        <button id="bFin" class="pri">Финал</button>
+      </header>
+      <section id="board" aria-label="Игровое поле"></section>
+      <section id="teams" aria-label="Команды"></section>
+    </main>
+
+    <dialog id="dQ" class="wide" aria-label="Вопрос">
+      <div class="top">
+        <strong id="qT"></strong><span id="qN"></span><span class="sp" id="time" role="timer"></span
+        ><button id="bTime">Старт</button>
+      </div>
+      <div class="mid" id="qM"></div>
+      <div class="foot" id="qF"></div>
+    </dialog>
+    <dialog id="dSet" aria-label="Команды и правила"></dialog>
+
+    <script src="js/questions.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
